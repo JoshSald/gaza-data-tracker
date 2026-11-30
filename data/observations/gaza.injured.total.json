@@ -21414,7 +21414,7 @@
       "archive": "archive/2026/11/917f729b652d99ff.json"
     },
     "quote": "\"injured_cum\": 176336",
-    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The original Ministry post for 28 November 2026 was not independently located. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
     "added_by": "importer:techforpalestine"
   }
 ]
