@@ -43,10 +43,67 @@ def _save_state(state: dict) -> None:
     WATCH_STATE.write_text(json.dumps(dict(sorted(state.items())), indent=2) + "\n")
 
 
+def _superseded_by(observations: list[dict]) -> dict[str, list[dict]]:
+    """Stored corrections, by the id each one supersedes."""
+    out: dict[str, list[dict]] = {}
+    for o in observations:
+        if o.get("supersedes"):
+            out.setdefault(o["supersedes"], []).append(o)
+    return out
+
+
+def _current(old: dict, superseded_by: dict[str, list[dict]]) -> tuple[dict | None, str | None]:
+    """Follow the chain of corrections from `old` to the observation that stands now.
+
+    Returns (observation, None), or (None, reason) when the chain cannot be trusted: two corrections of one
+    observation, a loop, or a correction of a different metric. Callers must then treat the figure as unresolved."""
+    cur, visited = old, {old["id"]}
+    while True:
+        nxt = superseded_by.get(cur["id"], [])
+        if not nxt:
+            return cur, None
+        if len(nxt) > 1:
+            ids = ", ".join(sorted(f"`{n['id']}`" for n in nxt))
+            return None, f"`{cur['id']}` has more than one correction ({ids})"
+        n = nxt[0]
+        if n["id"] in visited:
+            return None, f"corrections of `{old['id']}` form a loop"
+        if n.get("metric") != old.get("metric"):
+            return None, f"`{n['id']}` corrects `{cur['id']}` but is a different metric"
+        visited.add(n["id"])
+        cur = n
+
+
+def _sort_proposed(observations: list[dict], existing: list[dict]) -> tuple[list[dict], list[tuple[dict, dict, str | None]]]:
+    """Split proposed observations into new candidates and conflicts with what is stored.
+
+    A proposed id that is already stored is compared with the figure that stands now, after following any
+    `supersedes` corrections: a match is not a conflict, a different value is. If the corrections are ambiguous or
+    broken, it is always reported as a conflict so a person decides. Conflicts are (stored, proposed, note)."""
+    by_id = {o["id"]: o for o in existing}
+    superseded_by = _superseded_by(existing)
+    candidates: list[dict] = []
+    conflicts: list[tuple[dict, dict, str | None]] = []
+    for o in observations:
+        # The same figure can arrive twice in one run (a report uploaded twice, or repeated in the next issue):
+        # keep the first, and treat a different value for the same id as a conflict.
+        old = by_id.get(o["id"])
+        if old is None:
+            candidates.append(o)
+            by_id[o["id"]] = o
+            continue
+        current, problem = _current(old, superseded_by)
+        if current is None:
+            conflicts.append((old, o, f"cannot tell which figure stands: {problem}"))
+        elif current["value"] != o["value"]:
+            note = None if current is old else f"corrected by `{current['id']}`"
+            conflicts.append((current, o, note))
+    return candidates, conflicts
+
+
 def _run_entries(entries: list[dict], dry_run: bool) -> int:
     metrics, sources = store.load_metrics(), store.load_sources()
     existing = store.load_observations()
-    by_id = {o["id"]: o for o in existing}
     state = _load_state()
 
     proposals: list[tuple[dict, Proposal]] = []
@@ -64,18 +121,8 @@ def _run_entries(entries: list[dict], dry_run: bool) -> int:
             failed.append(entry["id"])
         proposals.append((entry, prop))
 
-    candidates, conflicts, notes = [], [], []
-    for entry, prop in proposals:
-        notes += prop.notes
-        for o in prop.observations:
-            # The same figure can arrive twice in one run (a report uploaded twice, or repeated in the next issue):
-            # keep the first, and treat a different value for the same id as a conflict.
-            old = by_id.get(o["id"])
-            if old is None:
-                candidates.append(o)
-                by_id[o["id"]] = o
-            elif old["value"] != o["value"]:
-                conflicts.append((old, o))
+    notes = [n for _, prop in proposals for n in prop.notes]
+    candidates, conflicts = _sort_proposed([o for _, prop in proposals for o in prop.observations], existing)
 
     # Run every rule over the stored data plus the candidates; drop candidates that break one.
     result = checks.check(existing + candidates, metrics, sources)
@@ -142,8 +189,10 @@ def _report(added, flags, errors, conflicts, proposals, notes, dry_run) -> str:
         lines.append("")
     if conflicts:
         lines += ["## Conflicts (not added)", "", "Same source, metric and date as a stored observation, but a different value. Decide which is right and add a correction with `supersedes` if needed.", ""]
-        for old, new in conflicts:
-            lines.append(f"- `{old['id']}`: stored {old['value']:,g}, new document says {new['value']:,g} ({new['document']['url']})")
+        for old, new, note in conflicts:
+            # Named by the proposed id; `old` is the figure that stands now (a correction, if there is one).
+            extra = f" ({note})" if note else ""
+            lines.append(f"- `{new['id']}`: stored {old['value']:,g}{extra}, new document says {new['value']:,g} ({new['document']['url']})")
         lines.append("")
     rejected = [(e, r) for e, p in proposals for r in p.rejected]
     if rejected or errors:
