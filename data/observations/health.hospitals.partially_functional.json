@@ -126,6 +126,28 @@
     "added_by": "importer:who"
   },
   {
+    "id": "who-health-hospitals-partially-functional-2024-05-08",
+    "metric": "health.hospitals.partially_functional",
+    "value": 12,
+    "kind": "count",
+    "bound": "exact",
+    "source": "who",
+    "as_of": "2024-05-08",
+    "period_start": null,
+    "period_end": "2024-05-08",
+    "document": {
+      "url": "https://media.githubusercontent.com/media/JoshSald/gaza-data-tracker/96dc3e991ffb69c0d152c11fdc043881bf81ddb9/archive/2026/10/a856d13dfea5c2d5.pdf",
+      "publisher": "Gaza data tracker repository: archived copy of WHO oPt Emergency Situation Update issue 30 (published by WHO, also hosted on UNISPAL)",
+      "retrieved_at": "2026-12-05T23:17:57+00:00",
+      "sha256": "a856d13dfea5c2d53d4b2cd49710d32a3776328edec06b27e5ceffa5738c48ca",
+      "archive": "archive/2026/10/a856d13dfea5c2d5.pdf",
+      "note": "Read from the repository's archived copy, pinned to commit 96dc3e9, because the original addresses no longer serve the PDF: https://www.emro.who.int/images/stories/palestine/Sitrep_-_issue_30.pdf and https://www.un.org/unispal/wp-content/uploads/2024/06/Sitrep_-_issue_30.pdf. The sha256 is checked against the copy archived from UNISPAL before it is read."
+    },
+    "quote": "12 Hospitals 0 Hospitals 9 Field 0 Field Hospitals 27 Primary\n36partially 36 minimally 9 Hospitals 9 minimally 89*health care\nfunctioning functional fully functional facilities are",
+    "caveat": "Out of 36 hospitals. WHO situation report issue 30. The quote is the text extracted from the dashboard, whose columns are interleaved: the figure, \"36partially\" and \"functioning\" are one column.",
+    "added_by": "importer:who"
+  },
+  {
     "id": "who-health-hospitals-partially-functional-2024-05-18",
     "metric": "health.hospitals.partially_functional",
     "value": 15,
