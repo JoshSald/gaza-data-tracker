@@ -21576,5 +21576,194 @@
     "quote": "\"killed_cum\": 74790",
     "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The original Ministry post for 28 November 2026 was not independently located. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
     "added_by": "importer:techforpalestine"
+  },
+  {
+    "id": "gaza-moh-gaza-killed-total-2026-11-30",
+    "metric": "gaza.killed.total",
+    "value": 74795,
+    "kind": "count",
+    "bound": "exact",
+    "source": "gaza-moh",
+    "as_of": "2026-11-30",
+    "period_start": "2023-10-07",
+    "period_end": "2026-11-30",
+    "document": {
+      "url": "https://data.techforpalestine.org/api/v2/casualties_daily.json",
+      "publisher": "Tech for Palestine",
+      "retrieved_at": "2026-12-11T22:01:16+00:00",
+      "sha256": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+      "archive": "archive/2026/12/7bcf26ed4dd4c272.json"
+    },
+    "quote": "\"killed_cum\": 74795",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "added_by": "importer:techforpalestine"
+  },
+  {
+    "id": "gaza-moh-gaza-killed-total-2026-12-02",
+    "metric": "gaza.killed.total",
+    "value": 74808,
+    "kind": "count",
+    "bound": "exact",
+    "source": "gaza-moh",
+    "as_of": "2026-12-02",
+    "period_start": "2023-10-07",
+    "period_end": "2026-12-02",
+    "document": {
+      "url": "https://data.techforpalestine.org/api/v2/casualties_daily.json",
+      "publisher": "Tech for Palestine",
+      "retrieved_at": "2026-12-11T22:01:16+00:00",
+      "sha256": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+      "archive": "archive/2026/12/7bcf26ed4dd4c272.json"
+    },
+    "quote": "\"killed_cum\": 74808",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "added_by": "importer:techforpalestine"
+  },
+  {
+    "id": "gaza-moh-gaza-killed-total-2026-12-03",
+    "metric": "gaza.killed.total",
+    "value": 74809,
+    "kind": "count",
+    "bound": "exact",
+    "source": "gaza-moh",
+    "as_of": "2026-12-03",
+    "period_start": "2023-10-07",
+    "period_end": "2026-12-03",
+    "document": {
+      "url": "https://data.techforpalestine.org/api/v2/casualties_daily.json",
+      "publisher": "Tech for Palestine",
+      "retrieved_at": "2026-12-11T22:01:16+00:00",
+      "sha256": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+      "archive": "archive/2026/12/7bcf26ed4dd4c272.json"
+    },
+    "quote": "\"killed_cum\": 74809",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "added_by": "importer:techforpalestine"
+  },
+  {
+    "id": "gaza-moh-gaza-killed-total-2026-12-05",
+    "metric": "gaza.killed.total",
+    "value": 74812,
+    "kind": "count",
+    "bound": "exact",
+    "source": "gaza-moh",
+    "as_of": "2026-12-05",
+    "period_start": "2023-10-07",
+    "period_end": "2026-12-05",
+    "document": {
+      "url": "https://data.techforpalestine.org/api/v2/casualties_daily.json",
+      "publisher": "Tech for Palestine",
+      "retrieved_at": "2026-12-11T22:01:16+00:00",
+      "sha256": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+      "archive": "archive/2026/12/7bcf26ed4dd4c272.json"
+    },
+    "quote": "\"killed_cum\": 74812",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "added_by": "importer:techforpalestine"
+  },
+  {
+    "id": "gaza-moh-gaza-killed-total-2026-12-06",
+    "metric": "gaza.killed.total",
+    "value": 74812,
+    "kind": "count",
+    "bound": "exact",
+    "source": "gaza-moh",
+    "as_of": "2026-12-06",
+    "period_start": "2023-10-07",
+    "period_end": "2026-12-06",
+    "document": {
+      "url": "https://data.techforpalestine.org/api/v2/casualties_daily.json",
+      "publisher": "Tech for Palestine",
+      "retrieved_at": "2026-12-11T22:01:16+00:00",
+      "sha256": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+      "archive": "archive/2026/12/7bcf26ed4dd4c272.json"
+    },
+    "quote": "\"killed_cum\": 74812",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "added_by": "importer:techforpalestine"
+  },
+  {
+    "id": "gaza-moh-gaza-killed-total-2026-12-07",
+    "metric": "gaza.killed.total",
+    "value": 74818,
+    "kind": "count",
+    "bound": "exact",
+    "source": "gaza-moh",
+    "as_of": "2026-12-07",
+    "period_start": "2023-10-07",
+    "period_end": "2026-12-07",
+    "document": {
+      "url": "https://data.techforpalestine.org/api/v2/casualties_daily.json",
+      "publisher": "Tech for Palestine",
+      "retrieved_at": "2026-12-11T22:01:16+00:00",
+      "sha256": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+      "archive": "archive/2026/12/7bcf26ed4dd4c272.json"
+    },
+    "quote": "\"killed_cum\": 74818",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "added_by": "importer:techforpalestine"
+  },
+  {
+    "id": "gaza-moh-gaza-killed-total-2026-12-08",
+    "metric": "gaza.killed.total",
+    "value": 74820,
+    "kind": "count",
+    "bound": "exact",
+    "source": "gaza-moh",
+    "as_of": "2026-12-08",
+    "period_start": "2023-10-07",
+    "period_end": "2026-12-08",
+    "document": {
+      "url": "https://data.techforpalestine.org/api/v2/casualties_daily.json",
+      "publisher": "Tech for Palestine",
+      "retrieved_at": "2026-12-11T22:01:16+00:00",
+      "sha256": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+      "archive": "archive/2026/12/7bcf26ed4dd4c272.json"
+    },
+    "quote": "\"killed_cum\": 74820",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "added_by": "importer:techforpalestine"
+  },
+  {
+    "id": "gaza-moh-gaza-killed-total-2026-12-09",
+    "metric": "gaza.killed.total",
+    "value": 74822,
+    "kind": "count",
+    "bound": "exact",
+    "source": "gaza-moh",
+    "as_of": "2026-12-09",
+    "period_start": "2023-10-07",
+    "period_end": "2026-12-09",
+    "document": {
+      "url": "https://data.techforpalestine.org/api/v2/casualties_daily.json",
+      "publisher": "Tech for Palestine",
+      "retrieved_at": "2026-12-11T22:01:16+00:00",
+      "sha256": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+      "archive": "archive/2026/12/7bcf26ed4dd4c272.json"
+    },
+    "quote": "\"killed_cum\": 74822",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "added_by": "importer:techforpalestine"
+  },
+  {
+    "id": "gaza-moh-gaza-killed-total-2026-12-10",
+    "metric": "gaza.killed.total",
+    "value": 74826,
+    "kind": "count",
+    "bound": "exact",
+    "source": "gaza-moh",
+    "as_of": "2026-12-10",
+    "period_start": "2023-10-07",
+    "period_end": "2026-12-10",
+    "document": {
+      "url": "https://data.techforpalestine.org/api/v2/casualties_daily.json",
+      "publisher": "Tech for Palestine",
+      "retrieved_at": "2026-12-11T22:01:16+00:00",
+      "sha256": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+      "archive": "archive/2026/12/7bcf26ed4dd4c272.json"
+    },
+    "quote": "\"killed_cum\": 74826",
+    "caveat": "Tech for Palestine maps report_source 'mohtel' to the Gaza Ministry of Health's Telegram channel. This quote is a literal JSON field from Tech for Palestine's dataset, not a verbatim Ministry post. The Ministry says its reported totals include deaths it can connect directly to an act of war.",
+    "added_by": "importer:techforpalestine"
   }
 ]
