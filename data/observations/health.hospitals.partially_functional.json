@@ -1374,5 +1374,30 @@
     "quote": "18 (51%) out of 35 hospitals evaluated are at least partially functioning.",
     "caveat": "Out of 35 hospitals WHO evaluated, excluding field hospitals. HeRAMS monthly snapshot.",
     "added_by": "importer:who"
+  },
+  {
+    "id": "who-health-hospitals-partially-functional-2026-11-30-monitoring-herams",
+    "metric": "health.hospitals.partially_functional",
+    "value": 18,
+    "kind": "count",
+    "bound": "exact",
+    "source": "who",
+    "as_of": "2026-11-30",
+    "period_start": null,
+    "period_end": "2026-11-30",
+    "dimensions": {
+      "monitoring": "herams"
+    },
+    "document": {
+      "url": "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams-opt-gaza-infographics-2026-11-en.pdf?sfvrsn=d70d0d9a_27&download=true",
+      "publisher": "World Health Organization (HeRAMS)",
+      "retrieved_at": "2026-12-18T21:11:34+00:00",
+      "sha256": "b420552cf7d8d9da4a281edacea2c493f07b2d74b3c3b37e373e0b518136b43b",
+      "archive": "archive/2026/12/b420552cf7d8d9da.txt",
+      "note": "Original is 12 MB; the archive keeps its extracted text. sha256 is of the original file."
+    },
+    "quote": "18 (51%) out of 35 hospitals evaluated are at least partially functioning.",
+    "caveat": "Out of 35 hospitals WHO evaluated, excluding field hospitals. HeRAMS monthly snapshot.",
+    "added_by": "importer:who"
   }
 ]

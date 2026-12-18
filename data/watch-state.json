@@ -5,6 +5,7 @@
   "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams-opt-gaza-infographics-2026-07-en.pdf?sfvrsn=9af344d2_8&download=true": "fa318b1b6d0f2f3778eb35c485435a3d40b66bfa7db7cfbfac1b6f369838e6e5",
   "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams-opt-gaza-infographics-2026-08-en.pdf?sfvrsn=d7ecc09c_7&download=true": "32c04a0897f18b5b41db827b5372410bbd0f5477834e82fafc8d09819eb263af",
   "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams-opt-gaza-infographics-2026-09-en.pdf?sfvrsn=8cbbff5f_16&download=true": "44366c29af3d1e9c36d982986da250a25073870987e60350ebe503c7e4ee44d0",
+  "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams-opt-gaza-infographics-2026-11-en.pdf?sfvrsn=d70d0d9a_27&download=true": "b420552cf7d8d9da4a281edacea2c493f07b2d74b3c3b37e373e0b518136b43b",
   "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams_opt_gaza_infographics_2024-11_en.pdf?sfvrsn=10cb406a_4&download=true": "68bfb54f938ec51c81b1291b451a54533c2799484b3cd0120caa4cead9fc4d64",
   "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams_opt_gaza_infographics_2024-12_en.pdf?sfvrsn=1fc6c543_3&download=true": "fcf76521b05806c997869866d06ca449d657f3e593ad3a67952026cb0a48775d",
   "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams_opt_gaza_infographics_2025-01_en.pdf?sfvrsn=836af41c_5&download=true": "629bb6ba35094d351d33127a2c29777f07b921a089a01cc3983c95d2ed577cb0",
@@ -23,10 +24,10 @@
   "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams_opt_gaza_infographics_2026-02_en.pdf?sfvrsn=412afa25_12&download=true": "b4fcd68cd10b15a556c7492755fe456fda573c8178e99338429bec5f646963d1",
   "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams_opt_gaza_infographics_2026-04.pdf?sfvrsn=c191167d_7&download=true": "55d005cfd6f940fffceabb3719bad51d19c7adfffc7b6c877902e3023d8fa0f7",
   "https://cdn.who.int/media/docs/default-source/documents/emergencies/herams/herams_opt_gaza_infographics_2026-10_en_final.pdf?sfvrsn=163e8f9_7&download=true": "ef9a85490b15ea2d666274877ee75455a7e23f67ba7ad51af51c1d6340bc79dd",
-  "https://data.techforpalestine.org/api/v2/casualties_daily.json": "7bcf26ed4dd4c272751a6a82588a27375f314af8182f2c97ad25804e7efff229",
+  "https://data.techforpalestine.org/api/v2/casualties_daily.json": "7a5b8c6cc71b3dae481930b512082c155f4e5a493341eaf18df7f4d91f93a000",
   "https://data.techforpalestine.org/api/v3/infrastructure-damaged.json": "51866aa4a7797370681979b5914848fe406c1b07730f59021e3700f00b58e353",
   "https://data.techforpalestine.org/api/v3/killed-in-gaza.min.json": "ba4a4b567c3bf8d474a0dc56371d034c445b95747632e21589a4c18fafef8e29",
-  "https://data.techforpalestine.org/api/v3/summary.json": "4572ae20854c6d6618a88ce0b1e76bf4ea3ec8964506812417657a2ac2afa9fb",
+  "https://data.techforpalestine.org/api/v3/summary.json": "1ae5c81d9e3d673e6efc4a1cfe199cf456e808cf238851076087956e0d0f458c",
   "https://gaza-aid-data.gov.il/mainhome/archive/": "85b4aaedeae6f21d8a9245449d8290a13cfc07819da856f99ffccb75d576e808",
   "https://info.un2720.org/assets/images/reports-infographics/Monthly%20Infographic(Apr_1).pdf": "7016fce68586a7ab751cf76196fcf9799aae2c410405cf941d40f292ed3deea9",
   "https://info.un2720.org/assets/images/reports-infographics/Monthly%20Infographic(August).pdf": "5db227bb650ea20844df4b02791fef86e4f7db09bda989a9765ac9a3cf68fe3c",
@@ -164,5 +165,6 @@
   "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-07": "fa318b1b6d0f2f3778eb35c485435a3d40b66bfa7db7cfbfac1b6f369838e6e5",
   "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-08": "32c04a0897f18b5b41db827b5372410bbd0f5477834e82fafc8d09819eb263af",
   "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-09": "44366c29af3d1e9c36d982986da250a25073870987e60350ebe503c7e4ee44d0",
-  "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-10": "ef9a85490b15ea2d666274877ee75455a7e23f67ba7ad51af51c1d6340bc79dd"
+  "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-10": "ef9a85490b15ea2d666274877ee75455a7e23f67ba7ad51af51c1d6340bc79dd",
+  "https://www.who.int/publications/m/item/herams-opt-gaza-infographics-2026-11": "b420552cf7d8d9da4a281edacea2c493f07b2d74b3c3b37e373e0b518136b43b"
 }
